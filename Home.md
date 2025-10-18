@@ -50,6 +50,8 @@ Las próximas mejoras incluirán:
 ## 👨‍💻 Autor
 
 Desarrollado a modo de práctica por **Brayan Rojas Lozano** 
+
+
 ---
 
 > 🌱 *"Pequeñas acciones generan grandes cambios. Compra con conciencia, vive en armonía con el planeta."*
