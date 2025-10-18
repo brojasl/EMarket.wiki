@@ -2,7 +2,7 @@
 
 Bienvenido(a) al repositorio **EcoMarket** 🌿  
 
-**EcoMarket** es una aplicación web orientada a la promoción y venta de productos ecológicos y sostenibles. Su objetivo principal es fomentar el consumo responsable mediante una plataforma amigable, moderna y adaptable a distintos dispositivos.
+**EcoMarket** la web orientada a la promoción y venta de productos ecológicos y sostenibles. Su objetivo principal es fomentar el consumo responsable mediante una plataforma amigable, moderna y adaptable a distintos dispositivos.(Recuerden que solo es una práctica para el Curso de Fundamentos de desarrollo web)
 
 ---
 
