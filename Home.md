@@ -49,10 +49,7 @@ Las próximas mejoras incluirán:
 
 ## 👨‍💻 Autor
 
-Desarrollado por **Brayan Rojas Lozano**  
-📧 *Contacto:* [tu-correo@ejemplo.com]  
-📍 *Ubicación:* La Oroya, Perú  
-
+Desarrollado a modo de práctica por **Brayan Rojas Lozano** 
 ---
 
 > 🌱 *"Pequeñas acciones generan grandes cambios. Compra con conciencia, vive en armonía con el planeta."*
